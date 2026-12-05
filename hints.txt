@@ -5,5 +5,5 @@ Level 2 (secret2.txt): AES-256-CBC with PBKDF2, base64.
 The password is one word from wordlist.txt.
 
 Prove a break by opening an Issue on my GitHub repository
-with the SHA-256 hash of the flag. Never post the flag itself.o
+with the SHA-256 hash of the flag. Never post the flag itself.
 
