@@ -4,3 +4,5 @@
 
 # don't ship the crack tool, people could use it to crack my box!
 crack.py
+caesar.py
+wordlist.txt
